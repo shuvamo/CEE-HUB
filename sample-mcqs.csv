@@ -1,0 +1,4 @@
+question,A,B,C,D,answer,explanation
+"SI unit of force is:",Joule,Newton,Watt,Pascal,B,"F = ma, so 1 N = 1 kg·m/s²"
+"Which mirror is used as a rear-view mirror in vehicles?",Concave,Plane,Convex,Parabolic,C,"A convex mirror gives an erect, diminished image with a wide field of view"
+"The unit of resistivity is:",Ohm,Ohm-metre,Ohm per metre,Siemens,B,"ρ = RA/L, so ohm × m² / m = Ω·m"
